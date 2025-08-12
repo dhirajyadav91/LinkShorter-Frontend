@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import axios from "axios";
+import { Link } from "react-router-dom";
 
 export default function Home() {
   const [longUrl, setLongUrl] = useState("");
@@ -31,18 +32,18 @@ export default function Home() {
         <div className="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
           <div className="flex items-center space-x-2">
             <img
-              src="/logo.svg"
+              src="/logo.png"
               alt="Logo"
               className="w-8 h-8"
             />
             <span className="font-bold text-lg text-blue-600">ShortLinker</span>
           </div>
-          <a
-            href="#"
+          <Link to="/about"
+           
             className="text-blue-600 font-medium hover:text-blue-800 transition"
           >
             About
-          </a>
+          </Link>
         </div>
       </nav>
 
